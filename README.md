@@ -51,4 +51,4 @@ The purpose of this project is to strengthen my understanding of Python programm
 
 7-Generate shopping reports
 
-8-Add a menu-driven interface using loops
+8-Add a menu-driven interface using loops.
